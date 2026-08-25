@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+*.dll
+*.exe
+*.zip
+*.7z
+*.tgz
+*.tar.gz
+logs/
